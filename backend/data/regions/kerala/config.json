@@ -1,0 +1,136 @@
+{
+  "region_id": "kerala",
+  "display_name": "Kerala",
+  "status": "active",
+  "currency": "INR",
+  "default_protein_target_g": 60,
+  "plate_focus": {
+    "Balanced": {
+      "protein_target_g": 60,
+      "protein_range_g": [
+        55,
+        65
+      ],
+      "portion_scale": {}
+    },
+    "High-Protein": {
+      "protein_target_g": 80,
+      "protein_range_g": [
+        80,
+        95
+      ],
+      "portion_scale": {
+        "protein": 1.5,
+        "pulse": 1.5
+      }
+    },
+    "Lighter-Rice": {
+      "protein_target_g": 60,
+      "protein_range_g": [
+        55,
+        65
+      ],
+      "portion_scale": {
+        "grain": 0.65,
+        "vegetable": 2,
+        "pulse": 1.25
+      }
+    }
+  },
+  "meal_protein_share": {
+    "Breakfast": 0.25,
+    "Lunch": 0.375,
+    "Dinner": 0.375
+  },
+  "default_pantry_staples": [
+    "coconut_oil",
+    "salt",
+    "turmeric_powder",
+    "chilli_powder",
+    "coriander_powder",
+    "mustard_seeds",
+    "curry_leaves"
+  ],
+  "protein_upgrades": [
+    {
+      "label": "Add 1 boiled egg",
+      "ingredient_id": "egg",
+      "qty": 1,
+      "diet": "Egg"
+    },
+    {
+      "label": "Add 1 cup curd",
+      "ingredient_id": "curd",
+      "qty": 150,
+      "diet": "Veg"
+    },
+    {
+      "label": "Add 30 g roasted peanuts",
+      "ingredient_id": "peanuts",
+      "qty": 30,
+      "diet": "Veg"
+    }
+  ],
+  "pantry_picks": [
+    {
+      "id": "matta_rice",
+      "label": "Matta Rice",
+      "emoji": "🍚"
+    },
+    {
+      "id": "coconut",
+      "label": "Coconut",
+      "emoji": "🥥"
+    },
+    {
+      "id": "egg",
+      "label": "Eggs",
+      "emoji": "🥚"
+    },
+    {
+      "id": "onion",
+      "label": "Onions",
+      "emoji": "🧅"
+    },
+    {
+      "id": "shallots",
+      "label": "Shallots",
+      "emoji": "🧅"
+    },
+    {
+      "id": "curd",
+      "label": "Curd",
+      "emoji": "🥛"
+    },
+    {
+      "id": "rice_flour",
+      "label": "Puttu Podi",
+      "emoji": "🌾"
+    },
+    {
+      "id": "atta",
+      "label": "Atta",
+      "emoji": "🫓"
+    },
+    {
+      "id": "green_chilli",
+      "label": "Green Chillies",
+      "emoji": "🌶️"
+    },
+    {
+      "id": "garlic",
+      "label": "Garlic",
+      "emoji": "🧄"
+    },
+    {
+      "id": "ginger",
+      "label": "Ginger",
+      "emoji": "🫚"
+    },
+    {
+      "id": "toor_dal",
+      "label": "Sambar Dal",
+      "emoji": "🫘"
+    }
+  ]
+}
